@@ -233,6 +233,14 @@
       "description": "A plugin that lets you compare two BPMN 2.0 diagrams side-by-side inside the Camunda Modeler.",
       "url": "https://github.com/renis1235/camunda-modeler-diffing",
       "category": "BPMN"
+    },
+    {
+      "id": "process-simulator",
+      "displayName": "Process Simulator",
+      "version": "1.0.1",
+      "description": "Discrete-event BPMN 2.0 process simulator with token playback, queues, value stream analysis, cost and revenue calculation, and scenario comparison.",
+      "url": "https://github.com/BFH-Process-Digitalization/process-simulator",
+      "category": "BPMN"
     }
   ]
 }
