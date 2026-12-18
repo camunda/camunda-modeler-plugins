@@ -60,6 +60,7 @@ You can find the plugins below in an accessible, structured format in the [`plug
 * [Enhanced Color Picker](https://github.com/kommitters/camunda-modeler-plugin-enhanced-color-picker) - A plugin for the Camunda Modeler that adds a flexible color picker to the toolbar, allowing you to apply preset colors to your BPMN elements easily.
 * [BPMN Diff Plugin](https://github.com/renis1235/camunda-modeler-diffing) - A plugin that lets you compare two BPMN 2.0 diagrams side-by-side inside the Camunda Modeler.
 * [Process Simulator Plugin](https://github.com/BFH-Process-Digitalization/process-simulator) - A discrete-event BPMN 2.0 simulator with token playback, queues, value stream analysis, cost and revenue calculation, and multi-replication scenario comparison.
+* [Label Style Fonts Plugin](https://github.com/paul0x7CF/camunda-modeler-label-style-fonts-plugin) - A plugin that sets the font size of BPMN labels and stores it in the diagram as `BPMNLabelStyle`.
 
 ### dmn-js
 
