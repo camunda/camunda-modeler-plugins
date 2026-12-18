@@ -241,6 +241,14 @@
       "description": "Discrete-event BPMN 2.0 process simulator with token playback, queues, value stream analysis, cost and revenue calculation, and scenario comparison.",
       "url": "https://github.com/BFH-Process-Digitalization/process-simulator",
       "category": "BPMN"
+    },
+    {
+      "id": "label-style-fonts",
+      "displayName": "Label Style Fonts",
+      "version": "0.1.0",
+      "description": "Sets the font size of BPMN labels and stores it in the diagram as BPMNLabelStyle.",
+      "url": "https://github.com/paul0x7CF/camunda-modeler-label-style-fonts-plugin",
+      "category": "BPMN"
     }
   ]
 }
